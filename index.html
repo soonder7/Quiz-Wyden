@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz HTML, CSS & JavaScript</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <h1>Quiz HTML, CSS & JavaScript</h1>
+        
+        <div class="user-input" id="user-input">
+            <p>Digite seu nome para começar:</p>
+            <input type="text" id="username" placeholder="Seu nome" maxlength="30">
+            <br>
+            <button onclick="startQuiz()">Iniciar Quiz</button>
+        </div>
+
+        <div class="quiz" id="quiz">
+            <div class="question-counter" id="counter"></div>
+            <h2 id="question">pergunta</h2>
+            <div id="answers"></div>
+            <button id="proxima-btn">Próxima Pergunta</button>
+        </div>
+
+        <div class="result-container" id="result-container">
+            <div class="result-header">
+                <h2>Resultado do Quiz</h2>
+                <div class="user-name" id="result-username"></div>
+            </div>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-label">Acertos:</span>
+                    <span class="stat-value" id="acertos"></span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Erros:</span>
+                    <span class="stat-value" id="erros"></span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Aproveitamento:</span>
+                    <span class="stat-value" id="percentual"></span>
+                </div>
+            </div>
+            <div class="performance-message" id="performance-message"></div>
+            <div class="chart-container">
+                <canvas id="resultChart"></canvas>
+            </div>
+            <button id="restart-btn" onclick="restartQuiz()">Fazer Novamente</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
